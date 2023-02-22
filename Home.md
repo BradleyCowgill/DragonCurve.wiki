@@ -1,3 +1,5 @@
+
+***
 # Dragon Curve Fractal Generator
 
 This Python program generates and displays the nth iteration of the dragon curve fractal. The algorithm used is constructive on previous iterations, so while there may be faster ways to achieve the same final result, this program provides a unique and interesting method to create the fractal.
@@ -34,3 +36,7 @@ This program was coded with Python 3.11 (64-bit) and may have compatibility issu
 ## Contributing
 
 Contributions are welcome and encouraged. Please feel free to submit a pull request if you have suggestions for improving the code. Any questions can be sent to bradleyjcowgill@gmail.com
+***
+
+***
+> 
