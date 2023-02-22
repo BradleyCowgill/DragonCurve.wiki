@@ -13,11 +13,11 @@ The Dragon Curve is a mathematical fractal that is created from the simple act o
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/113398737/220553278-84dc212c-ae1e-406f-bd03-1113858c33a4.png" />
+  <img src="https://user-images.githubusercontent.com/113398737/220553278-84dc212c-ae1e-406f-bd03-1113858c33a4.png" width="480" height="360" />
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/113398737/220553333-2a3b0a36-bff8-4107-bb32-88d671230d62.png" />
+  <img src="https://user-images.githubusercontent.com/113398737/220553333-2a3b0a36-bff8-4107-bb32-88d671230d62.png" width="480" height="360" />
 </p>
 
 
