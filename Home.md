@@ -10,9 +10,6 @@ The Dragon Curve is a mathematical fractal that is created from the simple act o
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/113398737/220553119-b2f0d003-085a-4740-bdcf-2e5ecf56d4ea.png" width="480" height="360" />
-</p>
-
-<p align="center">
   <img src="https://user-images.githubusercontent.com/113398737/220553278-84dc212c-ae1e-406f-bd03-1113858c33a4.png" width="480" height="360" />
 </p>
 
