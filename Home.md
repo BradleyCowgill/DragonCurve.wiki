@@ -12,8 +12,16 @@ The Dragon Curve is a mathematical fractal that is created from the simple act o
   <img src="https://user-images.githubusercontent.com/113398737/220553119-b2f0d003-085a-4740-bdcf-2e5ecf56d4ea.png" />
 </p>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/113398737/220553278-84dc212c-ae1e-406f-bd03-1113858c33a4.png" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/113398737/220553333-2a3b0a36-bff8-4107-bb32-88d671230d62.png" />
+</p>
+
+
 Please see Brady Haran and Rob Eastaway's video below to learn more about the Dragon Curve:
-![Dragon_Curve5](https://user-images.githubusercontent.com/113398737/220553119-b2f0d003-085a-4740-bdcf-2e5ecf56d4ea.png)
 
 https://youtu.be/wCyC-K_PnRY 
 
