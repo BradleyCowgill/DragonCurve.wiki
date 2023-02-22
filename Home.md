@@ -7,6 +7,8 @@ This Python program generates and displays the nth iteration of the dragon curve
 The Dragon Curve is a mathematical fractal that is created from the simple act of repeatedly folding a piece of paper in half over itself. Each time the paper is folded in half (each iteration), the paper can be unraveled to see "peaks" and "valleys". From such a simple premise emerges a beautiful and seemingly chaotic pattern. This pattern is easiest to visualize when the fold crease angles are set to 90 degrees.
 
 ![Dragon Curve Iteration 3](https://i.imgur.com/Epte27G.png)
+***
+
 
 Please see Brady Haran and Rob Eastaway's video below to learn more about the Dragon Curve:
 
