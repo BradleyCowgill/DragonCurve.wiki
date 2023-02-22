@@ -11,9 +11,6 @@ The Dragon Curve is a mathematical fractal that is created from the simple act o
 <p align="center">
   <img src="https://i.imgur.com/Epte27G.png" />
 </p>
-![Dragon Curve Iteration 3](https://i.imgur.com/Epte27G.png)
-***
-
 
 Please see Brady Haran and Rob Eastaway's video below to learn more about the Dragon Curve:
 
